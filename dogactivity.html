@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Activity</title>
+    <style>
+        #container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height:100vh;
+            align-items: center;
+            background-color: aliceblue;
+        }
+        button{
+            height:60px;
+            width:60px;
+            margin:10px;
+        }
+        #eat{
+            background-color: aqua;
+            color: black;
+        }
+        #dance{
+            background-color: palevioletred;
+            color:black;
+        }
+        #sleep{
+            background-color:blueviolet;
+            color: black;
+        }
+
+        img{
+            height:150px;
+            width:150px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id = "container">
+    <img id="dog_image" src="https://tse4.mm.bing.net/th/id/OIP.giGnJO1TDlDAHkfbaqtKnQHaE8?pid=Api&P=0&h=180">
+    <div>
+    <button id="eat" onclick="dogeat()">eat</button>
+    <button id="dance" onclick="dogdance()">dance</button>
+    <button id="sleep" onclick="dogsleep()">sleep</button>
+    </div>
+     </div>
+
+ <script>
+    function dogeat(){
+        let a = document.getElementById("dog_image")
+        a.src="https://media.tenor.com/aDcIkiR86cQAAAAi/pawsum-playpawsum.gif"
+    }
+    function dogdance(){
+        let a= document.getElementById("dog_image")
+        a.src="https://media.tenor.com/fjFefVXbjosAAAAM/funny-dog-dance-dancing-dog.gi"
+       }
+    function dogsleep(){
+        let a = document.getElementById("dog_image")
+        a.src="https://media1.tenor.com/m/KNK3P4nmoDoAAAAC/dog-bed.gif"
+    }
+ </script>
+</body>
+</html>
